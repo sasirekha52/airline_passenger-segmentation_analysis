@@ -1,0 +1,7 @@
+Passenger_Segment,Passengers,Avg_Delay,Avg_Service,Avg_Value,Satisfaction,Revenue_%
+Average Traveller,39001,17.87,2.97,2356.07,0.26,8.32
+High Value At Risk,16207,0.0,3.63,7878.99,0.67,27.81
+Premium Loyal,9134,35.41,4.1,8680.07,0.83,30.64
+Regular Traveller,12901,2.38,3.84,5143.97,0.65,18.16
+Satisfied Traveller,14561,37.03,3.65,2811.01,0.43,9.92
+Unsatisfied Passenger,12100,0.0,2.58,1457.02,0.17,5.14

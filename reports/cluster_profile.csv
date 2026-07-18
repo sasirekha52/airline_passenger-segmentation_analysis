@@ -1,0 +1,5 @@
+Cluster,Age,Flight Distance,Overall_Service_Score,Comfort_Score,Digital_Experience,Travel_Experience,Total_Delay,Customer_Value,satisfaction,Passenger_Count
+0,43.89,2712.57,3.9,4.04,3.38,3.78,13.57,10510.22,0.85,20353
+1,37.56,895.57,2.95,2.94,2.53,2.81,55.66,2579.31,0.17,14871
+2,36.83,901.44,2.65,2.53,2.18,2.45,5.14,2333.42,0.15,33193
+3,39.95,698.73,3.8,3.92,3.49,3.74,8.89,2650.72,0.57,35487
